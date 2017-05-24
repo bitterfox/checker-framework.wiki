@@ -1,6 +1,6 @@
 
 * June
-  * 1st week: Default case in switch statements not handled correctly
+ * 1st week: Default case in switch statements not handled correctly
 - June 2nd week: Incomplete handling of VarArgs in dataflow
 - June 3rd week: Poor Nullness Checker performance when code has many assignments
 - June 4th week: Incorrect handling of 'finally'?
