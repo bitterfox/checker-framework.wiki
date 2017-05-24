@@ -3,6 +3,7 @@
 - Dup: [Removing gratuitous initialization leads to type-checking error](https://github.com/typetools/checker-framework/issues/1291)
 
 [Flow refinement is ignored when initializing the store for inner classes](https://github.com/typetools/checker-framework/issues/266)
+- Sim: [Refined local variables in lambda bodies](https://github.com/typetools/checker-framework/issues/1248)
 
 [Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536)
 
