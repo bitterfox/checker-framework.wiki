@@ -14,6 +14,8 @@
 
 [Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released](https://github.com/typetools/checker-framework/issues/804)
 
+[CFG construction does not have branches to catch blocks for unchecked exceptions](https://github.com/typetools/checker-framework/issues/1214)
+
 # difficult
 [Boolean variables aliased to data-flow facts](https://github.com/typetools/checker-framework/issues/406)
 
