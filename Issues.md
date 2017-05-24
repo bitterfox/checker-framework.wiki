@@ -1,6 +1,8 @@
 # easy
 [Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293)
+
 [Flow refinement is ignored when initializing the store for inner classes](https://github.com/typetools/checker-framework/issues/266)
+
 [Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536)
 
 # middle
