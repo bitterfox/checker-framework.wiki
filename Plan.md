@@ -1,4 +1,4 @@
-
+* * * * * aaa
 - June
 -- 1st week: Default case in switch statements not handled correctly
 - June 2nd week: Incomplete handling of VarArgs in dataflow
