@@ -6,7 +6,9 @@
 [Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536)
 
 # middle
-https://github.com/typetools/checker-framework/issues/753
-https://github.com/typetools/checker-framework/issues/406
+[Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753)
 
 # difficult
+[Boolean variables aliased to data-flow facts](https://github.com/typetools/checker-framework/issues/406)
+
+# untriaged
