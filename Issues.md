@@ -1,5 +1,6 @@
 # easy
 [Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293)
+- Dup: [Removing gratuitous initialization leads to type-checking error](https://github.com/typetools/checker-framework/issues/1291)
 
 [Flow refinement is ignored when initializing the store for inner classes](https://github.com/typetools/checker-framework/issues/266)
 
