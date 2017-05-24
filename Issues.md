@@ -10,6 +10,8 @@
 # middle
 [Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753)
 
+[Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released](https://github.com/typetools/checker-framework/issues/804)
+
 # difficult
 [Boolean variables aliased to data-flow facts](https://github.com/typetools/checker-framework/issues/406)
 
