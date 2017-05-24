@@ -7,6 +7,8 @@
 
 [Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536)
 
+[Incomplete handling of VarArgs in dataflow](https://github.com/typetools/checker-framework/issues/1218)
+
 # middle
 [Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753)
 
