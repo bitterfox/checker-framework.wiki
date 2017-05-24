@@ -9,6 +9,7 @@
 [Default case in switch statements not handled correctly](https://github.com/typetools/checker-framework/issues/1180)
 
 # middle
+[Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867)
 
 [Flow refinement is ignored when initializing the store for inner classes](https://github.com/typetools/checker-framework/issues/266)
 - Sim: [Refined local variables in lambda bodies](https://github.com/typetools/checker-framework/issues/1248)
@@ -23,3 +24,5 @@
 [Boolean variables aliased to data-flow facts](https://github.com/typetools/checker-framework/issues/406)
 
 # untriaged
+
+[](https://github.com/typetools/checker-framework/issues/765)
