@@ -17,6 +17,7 @@
 [Flow refinement is ignored when initializing the store for inner classes](https://github.com/typetools/checker-framework/issues/266)
 - Sim: [Refined local variables in lambda bodies](https://github.com/typetools/checker-framework/issues/1248)
 - Rel: [Annonymous class in field initializer needs to treat surrounding class as under initialization](https://github.com/typetools/checker-framework/issues/904)
+
 [Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753)
 
 [Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released](https://github.com/typetools/checker-framework/issues/804)
