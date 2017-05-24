@@ -1,6 +1,7 @@
 # easy
 [Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293)
 - Dup: [Removing gratuitous initialization leads to type-checking error](https://github.com/typetools/checker-framework/issues/1291)
+- Dup: [Control flow graph construction is not cognizant of Checker Framework types](https://github.com/typetools/checker-framework/issues/341)
 
 [Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536)
 
