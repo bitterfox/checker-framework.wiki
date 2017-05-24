@@ -11,6 +11,8 @@
 # middle
 [Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867)
 
+[Handling of breaks in try/finally leads to unsoundness](https://github.com/typetools/checker-framework/issues/548)
+
 [Flow refinement is ignored when initializing the store for inner classes](https://github.com/typetools/checker-framework/issues/266)
 - Sim: [Refined local variables in lambda bodies](https://github.com/typetools/checker-framework/issues/1248)
 - Rel: [Annonymous class in field initializer needs to treat surrounding class as under initialization](https://github.com/typetools/checker-framework/issues/904)
@@ -25,4 +27,10 @@
 
 # untriaged
 
-[](https://github.com/typetools/checker-framework/issues/765)
+https://github.com/typetools/checker-framework/issues/765
+
+https://github.com/typetools/checker-framework/issues/595
+
+https://github.com/typetools/checker-framework/issues/554
+
+https://github.com/typetools/checker-framework/issues/553
