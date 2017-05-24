@@ -9,6 +9,8 @@
 
 [Incomplete handling of VarArgs in dataflow](https://github.com/typetools/checker-framework/issues/1218)
 
+[Default case in switch statements not handled correctly](https://github.com/typetools/checker-framework/issues/1180)
+
 # middle
 [Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753)
 
