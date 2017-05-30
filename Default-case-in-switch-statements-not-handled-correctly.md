@@ -1,3 +1,6 @@
+
+[Default case in switch statements not handled correctly](https://github.com/typetools/checker-framework/issues/1180)
+
 The cause of the problem is not creating the node to load the variable from the current store.
 Due not to load the variable and to see the variable of wrong type, another case node captures the variable of wrong type and failed to determine most specific value to update store.
 
