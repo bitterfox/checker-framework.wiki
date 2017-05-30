@@ -40,7 +40,7 @@ In second case, the type of the local variable node is still `@IntVal({1, 2, 3})
 After comparing each value of `1, 2, 3` with `2`, ValueTransfer try to update store with current store(`x: @IntVal(2, 3)`)
 ```
 thenStore: {x: @IntVal(2)}
-elseStore: {x: @IntVal(1, 3)}
+elseStore: {x: @IntVal(1, 3)} // will fail
 ```
 Updating thenStore will succeed, but another will not happened because:
 - `BOTTOMVAL` is selected to the candidate for the new type because `@IntVal(1, 3)` is not sub type of `@IntVal(2, 3)` and opposite case is also not.
