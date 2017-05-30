@@ -36,7 +36,7 @@ thenStore: {x: @IntVal(1)}
 elseStore: {x: @IntVal(2, 3)}
 ```
 
-In second case, the type of the local variable node is still `@IntVal({1, 2, 3})`.
+In second case, the type of the local variable node is still `@IntVal({1, 2, 3})`(because it still refer `x@1 : @IntVal({1, 2, 3})`).
 After comparing each value of `1, 2, 3` with `2`, ValueTransfer try to update store with current store(`x: @IntVal(2, 3)`)
 ```
 thenStore: {x: @IntVal(2)}
