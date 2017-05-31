@@ -1,17 +1,17 @@
 # easy
-[Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293)
-- Dup: [Removing gratuitous initialization leads to type-checking error](https://github.com/typetools/checker-framework/issues/1291)
-- Dup: [Control flow graph construction is not cognizant of Checker Framework types](https://github.com/typetools/checker-framework/issues/341)
-
-[Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536)
+[Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867)
 
 [Incomplete handling of VarArgs in dataflow](https://github.com/typetools/checker-framework/issues/1218)
 
+[Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536)
+
 [Default case in switch statements not handled correctly](https://github.com/typetools/checker-framework/issues/1180)
 
-[Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867)
 
 # middle
+[Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293)
+- Dup: [Removing gratuitous initialization leads to type-checking error](https://github.com/typetools/checker-framework/issues/1291)
+- Dup: [Control flow graph construction is not cognizant of Checker Framework types](https://github.com/typetools/checker-framework/issues/341)
 
 [Handling of breaks in try/finally leads to unsoundness](https://github.com/typetools/checker-framework/issues/548)
 
