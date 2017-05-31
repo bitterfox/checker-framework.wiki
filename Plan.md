@@ -1,9 +1,10 @@
 
 * June
-  * 1st week: Default case in switch statements not handled correctly
+  * 1st week: Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements
   * 2nd week: Incomplete handling of VarArgs in dataflow
   * 3rd week: Poor Nullness Checker performance when code has many assignments
   * 4th week: Incorrect handling of 'finally'?
+  * ???: Default case in switch statements not handled correctly
 
 * July
   * 1st week: Incorrect handling of 'finally'? (It seems to me that I need 2 weeks or more to fix this)
@@ -13,7 +14,7 @@
 
 * Aug
   * 1st week: Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released
-  * 2nd week: Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements
+  * 2nd week: 
   * 3rd&4th week: Flow refinement is ignored when initializing the store for inner classes
 
 Overall, I'd like to address to 
