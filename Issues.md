@@ -9,8 +9,9 @@
 
 [Default case in switch statements not handled correctly](https://github.com/typetools/checker-framework/issues/1180)
 
-# middle
 [Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867)
+
+# middle
 
 [Handling of breaks in try/finally leads to unsoundness](https://github.com/typetools/checker-framework/issues/548)
 
