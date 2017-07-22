@@ -12,7 +12,7 @@
   * [x] 4th week: Flow Expression parser: parse method arguments containing dots
 
 * Aug
-  * [ ] 1st week: Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released
+  * [x] 1st week: Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released
   * [ ] 2nd week: 
   * [ ] 3rd&4th week: Flow refinement is ignored when initializing the store for inner classes
 
