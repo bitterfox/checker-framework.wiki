@@ -8,7 +8,7 @@
   * [ ] 1st week: Incorrect handling of 'finally'? (It seems to me that I need 2 weeks or more to fix this)
   * [ ] 2nd week: Incorrect handling of 'finally'?
   * [ ]         : Handling of breaks in try/finally leads to unsoundness
-  * [ ] 3rd week: CFG construction does not have branches to catch blocks for unchecked exceptions
+  * [x] 3rd week: CFG construction does not have branches to catch blocks for unchecked exceptions
   * [x] 4th week: Flow Expression parser: parse method arguments containing dots
 
 * Aug
