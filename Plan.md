@@ -5,8 +5,8 @@
   * [x] 4th week: Default case in switch statements not handled correctly
 
 * July
-  * [ ] 1st week: Incorrect handling of 'finally'? (It seems to me that I need 2 weeks or more to fix this)
-  * [ ] 2nd week: Incorrect handling of 'finally'?
+  * [x] 1st week: Incorrect handling of 'finally'? (It seems to me that I need 2 weeks or more to fix this)
+  * [x] 2nd week: Incorrect handling of 'finally'?
   * [ ]         : Handling of breaks in try/finally leads to unsoundness
   * [x] 3rd week: CFG construction does not have branches to catch blocks for unchecked exceptions
   * [x] 4th week: Flow Expression parser: parse method arguments containing dots
