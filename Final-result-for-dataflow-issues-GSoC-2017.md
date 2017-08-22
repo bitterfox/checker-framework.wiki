@@ -1,7 +1,7 @@
 This page is a final report of "Improving dataflow framework and analyzers" for CheckerFramework in GSoC 2017.
 In this project, I've aimed to address most of the issues in dataflow framework to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
 
-# Issues which I've addressed in GSoC 2017, and PR for it
+# Issues which I've addressed in GSoC 2017, and PRs for it
 PR status is based on 23th, Aug in JST.
 
 ### [#867: Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867) `False Positive` `False Negative`
