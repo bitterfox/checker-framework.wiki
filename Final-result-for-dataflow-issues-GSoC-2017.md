@@ -1,4 +1,3 @@
-# Summary of my project
 This page is a final report of "Improving dataflow framework and analyzers" for CheckerFramework in GSoC 2017.
 In this project, I've aimed to address most of the issues in dataflow framework to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
 
