@@ -32,3 +32,7 @@ You can see current diff [here](https://github.com/bitterfox/checker-framework/p
 
 ### [#1438: nullness checker performance pathology](https://github.com/typetools/checker-framework/issues/1438)
 Still working on this.
+
+# Some other materials
+### Compariation with my first plan
+You can see [my first plan](https://github.com/bitterfox/checker-framework/wiki/Plan). As you can see, I could address most of the issues which are in my first plan.
