@@ -38,4 +38,4 @@ Still working on this.
 
 # Some other materials
 ### Compariation with my first plan
-You can see [my first plan](https://github.com/bitterfox/checker-framework/wiki/Plan). As you can see, I could address most of the issues which are in my first plan.
+You can see [my first plan](https://github.com/bitterfox/checker-framework/wiki/Plan). As you can see, I was able to address most of the issues which are in my first plan.
