@@ -1,7 +1,7 @@
 This page is a final report of "Improving dataflow framework and analyzers" for [Checker Framework](checkerframework.org) in GSoC 2017.
 In this project, I've aimed to address most of [the issues in dataflow framework](https://github.com/typetools/checker-framework/issues?q=is%3Aopen+is%3Aissue+label%3ADataflow) to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
 
-# Issues and PRs
+# [My issues](https://github.com/typetools/checker-framework/issues?q=assignee%3Abitterfox) and [PRs](https://github.com/typetools/checker-framework/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Abitterfox)
 PR status is based on 23th, Aug in JST.
 
 ### [#293: Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293) `False Positive`
