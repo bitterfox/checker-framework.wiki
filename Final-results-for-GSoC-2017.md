@@ -1,26 +1,18 @@
-This page is a final report of "Improving dataflow framework and analyzers" for CheckerFramework in GSoC 2017.
-In this project, I've aimed to address most of the issues in dataflow framework to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
+This page is a final report of "Improving dataflow framework and analyzers" for [Checker Framework](checkerframework.org) in GSoC 2017.
+In this project, I've aimed to address most of [the issues in dataflow framework](https://github.com/typetools/checker-framework/issues?q=is%3Aopen+is%3Aissue+label%3ADataflow) to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
 
-# Issues which I've addressed in GSoC 2017, and PRs for it
+# Issues and PRs
 PR status is based on 23th, Aug in JST.
-
-### [#867: Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867) `False Positive` `False Negative`
-The PR is [#1311](https://github.com/typetools/checker-framework/pull/1311), which has been approved.
-
-### [#1218: Incomplete handling of VarArgs in dataflow](https://github.com/typetools/checker-framework/issues/1218) `False Negative`
-The PR is [#1390](https://github.com/typetools/checker-framework/pull/1390), which is still change requested and I'm now working on.
-
-### [#536: Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536) `Performance`
-The PR is [#1392](https://github.com/typetools/checker-framework/pull/1392), which is still change requested and I'm now working on.
-
-### [#1180: Default case in switch statements not handled correctly](https://github.com/typetools/checker-framework/issues/1180) `False Positive`
-The PR is [#1363](https://github.com/typetools/checker-framework/pull/1363), which has been approved.
 
 ### [#293: Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293) `False Positive`
 The PR is [#1429](https://github.com/typetools/checker-framework/pull/1429), which is still under review.
 
-### [#1214: CFG construction does not have branches to catch blocks for unchecked exceptions](https://github.com/typetools/checker-framework/issues/1214) `False Negative`
-The PR is [#1418](https://github.com/typetools/checker-framework/pull/1418), which has been approved.
+### [#536: Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536) `Performance`
+The PR is [#1392](https://github.com/typetools/checker-framework/pull/1392), which is still change requested and I'm now working on.
+
+### [#548: Handling of breaks in try/finally leads to unsoundness](https://github.com/typetools/checker-framework/issues/548) `False Negative`
+I have already fix for this issue. But I'm waiting for that PR #1429 is merged because my fix depends on it.
+You can see current diff [here](https://github.com/bitterfox/checker-framework/pull/1).
 
 ### [#753: Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753) `JavaExpressions`
 The PR is [#1396](https://github.com/typetools/checker-framework/pull/1396), which has been merged.
@@ -29,9 +21,17 @@ The PR is [#1396](https://github.com/typetools/checker-framework/pull/1396), whi
 ### [#804: Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released](https://github.com/typetools/checker-framework/issues/804) `JavaExpressions`
 The PR is [#1400](https://github.com/typetools/checker-framework/pull/1400), which has been merged.
 
-### [#548: Handling of breaks in try/finally leads to unsoundness](https://github.com/typetools/checker-framework/issues/548) `False Negative`
-I have already fix for this issue. But I'm waiting for that PR #1429 is merged because my fix depends on it.
-You can see current diff [here](https://github.com/bitterfox/checker-framework/pull/1).
+### [#867: Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867) `False Positive` `False Negative`
+The PR is [#1311](https://github.com/typetools/checker-framework/pull/1311), which has been approved.
+
+### [#1180: Default case in switch statements not handled correctly](https://github.com/typetools/checker-framework/issues/1180) `False Positive`
+The PR is [#1363](https://github.com/typetools/checker-framework/pull/1363), which has been approved.
+
+### [#1214: CFG construction does not have branches to catch blocks for unchecked exceptions](https://github.com/typetools/checker-framework/issues/1214) `False Negative`
+The PR is [#1418](https://github.com/typetools/checker-framework/pull/1418), which has been approved.
+
+### [#1218: Incomplete handling of VarArgs in dataflow](https://github.com/typetools/checker-framework/issues/1218) `False Negative`
+The PR is [#1390](https://github.com/typetools/checker-framework/pull/1390), which is still change requested and I'm now working on.
 
 ### [#1438: nullness checker performance pathology](https://github.com/typetools/checker-framework/issues/1438) `Performance`
 Still working on this.
