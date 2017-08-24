@@ -14,11 +14,11 @@ The PR is [#1392](https://github.com/typetools/checker-framework/pull/1392), whi
 I have already fix for this issue. But I'm waiting for that PR #1429 is merged because my fix depends on it.
 You can see current diff [here](https://github.com/bitterfox/checker-framework/pull/1).
 
-### [#753: Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753) `JavaExpressions`
+### [#753: Flow Expression parser: parse method arguments containing dots](https://github.com/typetools/checker-framework/issues/753) `Java Expressions`
 The PR is [#1396](https://github.com/typetools/checker-framework/pull/1396), which has been merged.
 [#1406 [flowexpr.parse.error] cannot parse the expression](https://github.com/typetools/checker-framework/issues/1406) is also fixed by the PR.
 
-### [#804: Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released](https://github.com/typetools/checker-framework/issues/804) `JavaExpressions`
+### [#804: Calling a method annotated with @Holding("this") @MayReleaseLocks does not cause "this" to be released](https://github.com/typetools/checker-framework/issues/804) `Java Expressions`
 The PR is [#1400](https://github.com/typetools/checker-framework/pull/1400), which has been merged.
 
 ### [#867: Dataflow: postfix increment and decrements are treated like prefix postfix increment and decrements](https://github.com/typetools/checker-framework/issues/867) `False Positive` `False Negative`
