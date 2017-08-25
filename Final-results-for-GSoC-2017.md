@@ -4,6 +4,13 @@ In this project, I've aimed to address most of [the issues in dataflow framework
 # [My Issues](https://github.com/typetools/checker-framework/issues?q=assignee%3Abitterfox) and [My Pull Requests](https://github.com/typetools/checker-framework/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Abitterfox)
 PR status is based on 23th, Aug in JST.
 
+### Tags
+`False Positive`, `False Negative`, `Performance` and `Java Expressions` are tags.
+`False Positive` issue is a cause of that Checker Framework emit errors/warnings for valid programs.
+On the other hand, `False Negative` one is a cause of that Checker Framework doesn't emit errors/warnings for illegal programs a.k.a. unsoundness.
+`Performance` issue is that simplily it cannot compile within acceptable seconds.
+`Java Expressions` issue is that internal language(Flow Expression) is not parsed correctly or it will be cause of false positive or negative by handled it incorrectly.
+
 ### [#293: Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293) `False Positive`
 The PR is [#1429](https://github.com/typetools/checker-framework/pull/1429), which is still under review.
 
