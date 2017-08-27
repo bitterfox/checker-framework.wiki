@@ -1,7 +1,7 @@
 This page is a final report of "Improving dataflow framework and analyzers" for [Checker Framework](checkerframework.org) in GSoC 2017.
 In this project, I've aimed to address most of [the issues in dataflow framework](https://github.com/typetools/checker-framework/issues?q=is%3Aopen+is%3Aissue+label%3ADataflow) to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
 
-I could learned following in this project(including general knowledges and implementations):
+I could learned followings in this project(including general knowledges and implementations):
 - What is dataflow/controlflow graph/analysis
 - How is dataflow graph constructed from AST
 - How to analyze dataflow(using store and value)
