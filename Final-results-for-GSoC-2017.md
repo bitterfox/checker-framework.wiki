@@ -1,6 +1,14 @@
 This page is a final report of "Improving dataflow framework and analyzers" for [Checker Framework](checkerframework.org) in GSoC 2017.
 In this project, I've aimed to address most of [the issues in dataflow framework](https://github.com/typetools/checker-framework/issues?q=is%3Aopen+is%3Aissue+label%3ADataflow) to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
 
+I could learned following in this project(including general knowledges and implementations):
+- What is dataflow/controlflow graph/analysis
+- How is dataflow graph constructed from AST
+- How to analyze dataflow(using store and value)
+- Entire of Checker Framework's structure(Dataflow analysis, Visitor for typechecking, etc...)
+- Detail of each component of Checker Framework
+- How to solve performance issues(I used jvisualvm)
+
 # [My Issues](https://github.com/typetools/checker-framework/issues?q=assignee%3Abitterfox) and [My Pull Requests](https://github.com/typetools/checker-framework/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Abitterfox)
 PR status is based on 23th, Aug in JST.
 
