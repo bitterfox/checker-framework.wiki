@@ -1,29 +1,30 @@
-This page is a final report of "Improving dataflow framework and analyzers" for [Checker Framework](checkerframework.org) in GSoC 2017.
-In this project, I've aimed to address most of [the issues in dataflow framework](https://github.com/typetools/checker-framework/issues?q=is%3Aopen+is%3Aissue+label%3ADataflow) to make it more accurate and faster and remove some false positives or negatives from Checker Framework.
+This page is my final report for "Improving dataflow framework and analyzers" [Checker Framework](checkerframework.org) GSoC 2017 project.
+In this project, I've aimed to address most of [the issues in Dataflow framework](https://github.com/typetools/checker-framework/issues?q=is%3Aopen+is%3Aissue+label%3ADataflow) to make it more accurate and faster, and remove some false positives and false negatives from the Checker Framework.
 
-I could learned followings in this project(including general knowledges and implementations):
+I learned the following in this project(including general CS knowledges and implementation techniques):
 - What is dataflow/controlflow graph/analysis
-- How is dataflow graph constructed from AST
-- How to analyze dataflow(using store and value)
-- Entire of Checker Framework's structure(Dataflow analysis, Visitor for typechecking, etc...)
-- Detail of each component of Checker Framework
+- How is dataflow graph constructed from the AST
+- How to analyze dataflow(using stores and values)
+- Entirety of the Checker Framework's structure(Dataflow analysis, Visitors for type-checking, etc...)
+- Details of each component of the Checker Framework
 - How to solve performance issues(I used jvisualvm)
 
 # [My Issues](https://github.com/typetools/checker-framework/issues?q=assignee%3Abitterfox) and [My Pull Requests](https://github.com/typetools/checker-framework/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Abitterfox)
-PR status is based on 23th, Aug in JST.
+PR status is based on 29th, Aug in JST.
 
 ### Tags
 `False Positive`, `False Negative`, `Performance` and `Java Expressions` are tags.
-`False Positive` issue is a cause of that Checker Framework emit errors/warnings for valid programs.
-On the other hand, `False Negative` one is a cause of that Checker Framework doesn't emit errors/warnings for illegal programs a.k.a. unsoundness.
-`Performance` issue is that simplily it cannot compile within acceptable seconds.
-`Java Expressions` issue is that internal language(Flow Expression) is not parsed correctly or it will be cause of false positive or negative by handled it incorrectly.
+
+- `False Positive` issues cause the Checker Framework to emit errors/warnings for valid programs.
+- On the other hand, `False Negative` issues cause the Checker Framework not to emit errors/warnings for illegal programs a.k.a. unsoundness.
+- `Performance` issue cause that something cannot compile within acceptable time.
+- `Java Expressions` issue cause that the internal language(Flow Expression) is not parsed correctly or will be the cause of false positive or negative errors.
 
 ### [#293: Incorrect handling of 'finally'?](https://github.com/typetools/checker-framework/issues/293) `False Positive`
-The PR is [#1429](https://github.com/typetools/checker-framework/pull/1429), which is still under review.
+The PR is [#1429](https://github.com/typetools/checker-framework/pull/1429), which is still change requested and I'm now working on.
 
 ### [#536: Poor Nullness Checker performance when code has many assignments](https://github.com/typetools/checker-framework/issues/536) `Performance`
-The PR is [#1392](https://github.com/typetools/checker-framework/pull/1392), which is still change requested and I'm now working on.
+The PR is [#1392](https://github.com/typetools/checker-framework/pull/1392), which is still under review.
 
 ### [#548: Handling of breaks in try/finally leads to unsoundness](https://github.com/typetools/checker-framework/issues/548) `False Negative`
 I have already fix for this issue. But I'm waiting for that PR #1429 is merged because my fix depends on it.
