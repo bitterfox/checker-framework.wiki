@@ -47,7 +47,7 @@ The PR is [#1363](https://github.com/typetools/checker-framework/pull/1363), whi
 The PR is [#1418](https://github.com/typetools/checker-framework/pull/1418), which has been approved.
 
 ### [#1218: Incomplete handling of VarArgs in dataflow](https://github.com/typetools/checker-framework/issues/1218) `False Negative`
-The PR is [#1390](https://github.com/typetools/checker-framework/pull/1390), which is still change requested and I'm now working on.
+The PR is [#1390](https://github.com/typetools/checker-framework/pull/1390), which is still under review.
 
 ### [#1438: nullness checker performance pathology](https://github.com/typetools/checker-framework/issues/1438) `Performance`
 Still working on this.
